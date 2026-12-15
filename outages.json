@@ -1,53 +1,42 @@
 [
   {
-    "lat": 30.30562,
-    "lon": -97.91546,
-    "source": "https://kubra.io/cluster-data/210/20d293c6-08fd-41b3-b96b-d2f522c74990/d22d48ac-093c-4f1a-963b-2d0e885d434d/public/cluster-1/02313012.json",
-    "cause": "Under Investigation",
-    "cause_orig": "No Selection",
-    "cluster": false,
-    "crew_status": "One or more crews have been assigned. ",
-    "crew_status_orig": "En Route",
-    "start_time": "2026-12-14T15:20Z",
-    "etr": "2026-12-14T17:35:55Z",
-    "n_out": 1,
-    "type_id": "8-0",
-    "_id": "30.30562-97.91546"
-  },
-  {
     "lat": null,
     "lon": [
       [
-        -97.70858,
-        30.26018
+        -97.7245,
+        30.25622
       ],
       [
-        -97.70877,
-        30.26021
+        -97.72464,
+        30.25627
       ],
       [
-        -97.70914,
-        30.2604
+        -97.72513,
+        30.25646
       ],
       [
-        -97.70842,
-        30.26021
+        -97.72498,
+        30.25683
       ],
       [
-        -97.70858,
-        30.26018
+        -97.7245,
+        30.25696
+      ],
+      [
+        -97.7245,
+        30.25622
       ]
     ],
-    "source": "https://kubra.io/cluster-data/210/20d293c6-08fd-41b3-b96b-d2f522c74990/d22d48ac-093c-4f1a-963b-2d0e885d434d/public/cluster-1/02313012.json",
+    "source": "https://kubra.io/cluster-data/103/20d293c6-08fd-41b3-b96b-d2f522c74990/d1a72492-778c-48c2-8c74-ec351d807d25/public/cluster-1/0231301.json",
     "cause": "Austin Energy: Maintenance scheduled today in your area may require an interruption in electric service. We apologize for any inconvenience this may cause.",
     "cause_orig": "Planned",
     "cluster": false,
     "crew_status": "One or more crews have been assigned. ",
     "crew_status_orig": "Onsite",
-    "start_time": "2026-12-14T13:54:35Z",
-    "etr": "2026-12-14T17:18:15Z",
+    "start_time": "2026-12-15T08:52Z",
+    "etr": "ETR-EXP",
     "n_out": 1,
-    "type_id": "8-1",
-    "_id": "null[[-97.70858,30.26018],[-97.70877,30.26021],[-97.70914,30.2604],[-97.70842,30.26021],[-97.70858,30.26018]]"
+    "type_id": "7-0",
+    "_id": "null[[-97.7245,30.25622],[-97.72464,30.25627],[-97.72513,30.25646],[-97.72498,30.25683],[-97.7245,30.25696],[-97.7245,30.25622]]"
   }
 ]

@@ -3,66 +3,30 @@
     {
       "geometry": {
         "coordinates": [
-          -97.91546,
-          30.30562
-        ],
-        "type": "Point"
-      },
-      "properties": {
-        "desc": {
-          "cause": {
-            "EN-US": "Under Investigation",
-            "ES-ES": "Investigaci\u00f3n en curso",
-            "es-US": "Investigaci\u00f3n en curso",
-            "orig": "No Selection"
-          },
-          "cluster": false,
-          "comments": null,
-          "crew_icon": true,
-          "crew_status": {
-            "EN-US": "One or more crews have been assigned. ",
-            "ES-ES": "Uno o m\u00e1s equipos se ha asignado. ",
-            "es-US": "Una o m\u00e1s tripulaciones est\u00e1n en camino.  ",
-            "orig": "En Route"
-          },
-          "cust_a": {
-            "val": 1
-          },
-          "etr": "2026-12-14T17:35:55Z",
-          "etr_confidence": null,
-          "inc_id": null,
-          "n_out": 1,
-          "start_time": "2026-12-14T15:20Z"
-        },
-        "id": "8-0",
-        "source": "https://kubra.io/cluster-data/210/20d293c6-08fd-41b3-b96b-d2f522c74990/d22d48ac-093c-4f1a-963b-2d0e885d434d/public/cluster-1/02313012.json",
-        "title": "Area Outage"
-      },
-      "type": "Feature"
-    },
-    {
-      "geometry": {
-        "coordinates": [
           [
             [
-              -97.70858,
-              30.26018
+              -97.7245,
+              30.25622
             ],
             [
-              -97.70877,
-              30.26021
+              -97.72464,
+              30.25627
             ],
             [
-              -97.70914,
-              30.2604
+              -97.72513,
+              30.25646
             ],
             [
-              -97.70842,
-              30.26021
+              -97.72498,
+              30.25683
             ],
             [
-              -97.70858,
-              30.26018
+              -97.7245,
+              30.25696
+            ],
+            [
+              -97.7245,
+              30.25622
             ]
           ]
         ],
@@ -86,16 +50,16 @@
             "orig": "Onsite"
           },
           "cust_a": {
-            "val": 7
+            "val": 8
           },
-          "etr": "2026-12-14T17:18:15Z",
+          "etr": "ETR-EXP",
           "etr_confidence": null,
           "inc_id": null,
           "n_out": 1,
-          "start_time": "2026-12-14T13:54:35Z"
+          "start_time": "2026-12-15T08:52Z"
         },
-        "id": "8-1",
-        "source": "https://kubra.io/cluster-data/210/20d293c6-08fd-41b3-b96b-d2f522c74990/d22d48ac-093c-4f1a-963b-2d0e885d434d/public/cluster-1/02313012.json",
+        "id": "7-0",
+        "source": "https://kubra.io/cluster-data/103/20d293c6-08fd-41b3-b96b-d2f522c74990/d1a72492-778c-48c2-8c74-ec351d807d25/public/cluster-1/0231301.json",
         "title": "Area Outage"
       },
       "type": "Feature"
