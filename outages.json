@@ -1,54 +1,83 @@
 [
   {
+    "lat": 30.2983,
+    "lon": -97.95468,
+    "source": "https://kubra.io/cluster-data/030/20d293c6-08fd-41b3-b96b-d2f522c74990/0174e861-483d-4cd3-a419-96c0e918e8cf/public/cluster-1/02313012030.json",
+    "cause": "Under Investigation",
+    "cause_orig": "No Selection",
+    "cluster": false,
+    "crew_status": "Pending",
+    "crew_status_orig": "N/A",
+    "start_time": "2026-12-16T16:50:43Z",
+    "etr": "2026-12-16T19:05:46Z",
+    "n_out": 1,
+    "type_id": "11-0",
+    "_id": "30.2983-97.95468"
+  },
+  {
+    "lat": 30.24503,
+    "lon": -97.76046,
+    "source": "https://kubra.io/cluster-data/031/20d293c6-08fd-41b3-b96b-d2f522c74990/0174e861-483d-4cd3-a419-96c0e918e8cf/public/cluster-1/02313012033130.json",
+    "cause": null,
+    "cause_orig": null,
+    "cluster": true,
+    "crew_status": null,
+    "crew_status_orig": null,
+    "start_time": "2026-12-16T15:20:02Z",
+    "etr": "2026-12-16T18:57:07Z",
+    "n_out": 2,
+    "type_id": "14-0",
+    "_id": "30.24503-97.76046"
+  },
+  {
     "lat": null,
     "lon": [
       [
-        -97.68824,
-        30.32673
+        -97.82279,
+        30.18724
       ],
       [
-        -97.69098,
-        30.32755
+        -97.82302,
+        30.1874
       ],
       [
-        -97.68871,
-        30.32969
+        -97.82272,
+        30.18784
       ],
       [
-        -97.6877,
-        30.32946
+        -97.82243,
+        30.18765
       ],
       [
-        -97.68676,
-        30.32832
-      ],
-      [
-        -97.68674,
-        30.32807
-      ],
-      [
-        -97.6868,
-        30.32704
-      ],
-      [
-        -97.68681,
-        30.32679
-      ],
-      [
-        -97.68824,
-        30.32673
+        -97.82279,
+        30.18724
       ]
     ],
-    "source": "https://kubra.io/cluster-data/103/20d293c6-08fd-41b3-b96b-d2f522c74990/4980db5e-ac7f-4384-928b-bed11079859b/public/cluster-1/0231301.json",
+    "source": "https://kubra.io/cluster-data/233/20d293c6-08fd-41b3-b96b-d2f522c74990/0174e861-483d-4cd3-a419-96c0e918e8cf/public/cluster-1/023130120332.json",
     "cause": "Under Investigation",
     "cause_orig": "No Selection",
+    "cluster": false,
+    "crew_status": "Pending",
+    "crew_status_orig": "N/A",
+    "start_time": "2026-12-16T16:33:09Z",
+    "etr": "2026-12-16T18:53:48Z",
+    "n_out": 1,
+    "type_id": "12-0",
+    "_id": "null[[-97.82279,30.18724],[-97.82302,30.1874],[-97.82272,30.18784],[-97.82243,30.18765],[-97.82279,30.18724]]"
+  },
+  {
+    "lat": 30.32812,
+    "lon": -97.68865,
+    "source": "https://kubra.io/cluster-data/121/20d293c6-08fd-41b3-b96b-d2f522c74990/0174e861-483d-4cd3-a419-96c0e918e8cf/public/cluster-1/023130121.json",
+    "cause": "An obstruction to the electrical grid has occurred (e.g., a traffic collision). Restoration time depends on the extent of the damage.",
+    "cause_orig": "Interference",
     "cluster": false,
     "crew_status": "One or more crews have been assigned. ",
     "crew_status_orig": "Onsite",
     "start_time": "2026-12-16T04:28:57Z",
-    "etr": "2026-12-16T06:09:49Z",
+    "etr": "2026-12-16T18:09:49Z",
     "n_out": 1,
-    "type_id": "7-0",
-    "_id": "null[[-97.68824,30.32673],[-97.69098,30.32755],[-97.68871,30.32969],[-97.6877,30.32946],[-97.68676,30.32832],[-97.68674,30.32807],[-97.6868,30.32704],[-97.68681,30.32679],[-97.68824,30.32673]]"
+    "type_id": "9-0",
+    "_id": "30.32812-97.68865"
   }
 ]
