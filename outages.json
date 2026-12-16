@@ -3,40 +3,52 @@
     "lat": null,
     "lon": [
       [
-        -97.7245,
-        30.25622
+        -97.68824,
+        30.32673
       ],
       [
-        -97.72464,
-        30.25627
+        -97.69098,
+        30.32755
       ],
       [
-        -97.72513,
-        30.25646
+        -97.68871,
+        30.32969
       ],
       [
-        -97.72498,
-        30.25683
+        -97.6877,
+        30.32946
       ],
       [
-        -97.7245,
-        30.25696
+        -97.68676,
+        30.32832
       ],
       [
-        -97.7245,
-        30.25622
+        -97.68674,
+        30.32807
+      ],
+      [
+        -97.6868,
+        30.32704
+      ],
+      [
+        -97.68681,
+        30.32679
+      ],
+      [
+        -97.68824,
+        30.32673
       ]
     ],
-    "source": "https://kubra.io/cluster-data/103/20d293c6-08fd-41b3-b96b-d2f522c74990/d1a72492-778c-48c2-8c74-ec351d807d25/public/cluster-1/0231301.json",
-    "cause": "Austin Energy: Maintenance scheduled today in your area may require an interruption in electric service. We apologize for any inconvenience this may cause.",
-    "cause_orig": "Planned",
+    "source": "https://kubra.io/cluster-data/103/20d293c6-08fd-41b3-b96b-d2f522c74990/4980db5e-ac7f-4384-928b-bed11079859b/public/cluster-1/0231301.json",
+    "cause": "Under Investigation",
+    "cause_orig": "No Selection",
     "cluster": false,
     "crew_status": "One or more crews have been assigned. ",
     "crew_status_orig": "Onsite",
-    "start_time": "2026-12-15T08:52Z",
-    "etr": "ETR-EXP",
+    "start_time": "2026-12-16T04:28:57Z",
+    "etr": "2026-12-16T06:09:49Z",
     "n_out": 1,
     "type_id": "7-0",
-    "_id": "null[[-97.7245,30.25622],[-97.72464,30.25627],[-97.72513,30.25646],[-97.72498,30.25683],[-97.7245,30.25696],[-97.7245,30.25622]]"
+    "_id": "null[[-97.68824,30.32673],[-97.69098,30.32755],[-97.68871,30.32969],[-97.6877,30.32946],[-97.68676,30.32832],[-97.68674,30.32807],[-97.6868,30.32704],[-97.68681,30.32679],[-97.68824,30.32673]]"
   }
 ]
